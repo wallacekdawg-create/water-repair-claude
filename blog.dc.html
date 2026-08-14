@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Water Damage & Basement Waterproofing Blog | Elko Water Damage Pros</title>
+<meta name="description" content="Guides on pipe bursts, winter freeze prevention, basement waterproofing, mold risk, and insurance for Elko, NV homeowners.">
+<link rel="stylesheet" href="_ds/modernist-50f0498d-7c47-4cc9-ae3a-fe197994d731/styles.css">
+<script src="_ds/modernist-50f0498d-7c47-4cc9-ae3a-fe197994d731/_ds_bundle.js"></script>
+</helmet>
+<dc-import name="Header" current-page="blog" hint-size="100%,64px"></dc-import>
+
+<section style="max-width:1200px;margin:0 auto;padding:clamp(40px,7vw,72px) clamp(20px,5vw,48px) clamp(24px,4vw,40px)">
+  <span style="display:inline-block;font-size:13px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--color-accent-700);background:var(--color-accent-100);padding:6px 12px;margin-bottom:18px">The blog</span>
+  <h1 style="font-family:var(--font-heading);font-weight:800;font-size:clamp(32px,4.6vw,48px);line-height:1.08;letter-spacing:-0.02em;margin:0 0 14px">Water damage &amp; waterproofing guides for Elko homeowners</h1>
+  <p style="font-size:16px;line-height:1.6;color:color-mix(in srgb, var(--color-text) 78%, transparent);max-width:60ch;margin:0">Practical, local advice on preventing and responding to water damage in high desert winters.</p>
+</section>
+
+<section style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,5vw,48px) clamp(48px,6vw,72px)">
+  <sc-for list="{{ posts }}" as="p" hint-placeholder-count="6">
+    <a href="{{ p.href }}" style="display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:20px clamp(20px,4vw,48px);align-items:baseline;padding:28px 0;border-top:2px solid var(--color-divider);text-decoration:none;color:inherit">
+      <p style="font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:color-mix(in srgb, var(--color-text) 55%, transparent);margin:0">{{ p.tag }} &middot; {{ p.readTime }}</p>
+      <div>
+        <h2 style="font-size:clamp(19px,2vw,23px);margin:0 0 8px">{{ p.title }}</h2>
+        <p style="font-size:14.5px;line-height:1.6;color:color-mix(in srgb, var(--color-text) 78%, transparent);max-width:64ch;margin:0">{{ p.excerpt }}</p>
+      </div>
+    </a>
+  </sc-for>
+</section>
+
+<dc-import name="Footer" hint-size="100%,240px"></dc-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      posts: [
+        { href: 'blog-burst-pipes.dc.html', tag: 'Emergencies', readTime: '5 min read', title: 'The First 24 Hours After a Pipe Bursts', excerpt: 'What to shut off, what to save, and who to call first when a pipe lets go in your home.' },
+        { href: 'blog-freeze-prevention.dc.html', tag: 'Winter Prep', readTime: '4 min read', title: 'Winter Pipe Freeze Prevention for Elko Homes', excerpt: 'Elko winters are hard on plumbing. Here is how to get ahead of frozen and burst pipes before the cold hits.' },
+        { href: 'blog-basement-signs.dc.html', tag: 'Waterproofing', readTime: '4 min read', title: '5 Signs Your Basement Needs Waterproofing', excerpt: 'Catch these warning signs before spring runoff turns a damp basement into a flooded one.' },
+        { href: 'blog-insurance-guide.dc.html', tag: 'Insurance', readTime: '6 min read', title: 'Does Homeowners Insurance Cover Water Damage?', excerpt: 'A plain-language guide to what is usually covered, what is not, and how to document a claim.' },
+        { href: 'blog-mold-timeline.dc.html', tag: 'Mold', readTime: '4 min read', title: 'How Fast Does Mold Grow After Water Damage?', excerpt: 'The timeline from a wet spot to a mold problem, and how to stop it before it starts.' },
+        { href: 'blog-sump-vs-drain.dc.html', tag: 'Waterproofing', readTime: '5 min read', title: 'Sump Pump vs. French Drain: Which Is Right for You?', excerpt: 'Two of the most common basement waterproofing systems, compared for Elko-area homes.' },
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>
